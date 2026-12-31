@@ -1,0 +1,364 @@
+{
+	"BundleName" : null,
+	"Hats" : [
+		{
+			"Main" : {
+				"Hash" : "af86e6a8a359abd9f0a7fd357baa5b29",
+				"Address" : "konETDw_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "d8975b8d4667795882200d204cf82619",
+				"Address" : "konETDw_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "マフィア",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "b23d7d3ad91b40e9aa3b3019e9081ffd",
+				"Address" : "AnQ8qj_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "c4508f61299b9be9f8fb84b386862db1",
+				"Address" : "AnQ8qj_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "音楽家",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "0eb3d61b9702aeeb894c3886df9dd63a",
+				"Address" : "EzWrqwzGb_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : True,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "ジャスティス",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "587f5d41adb30d25c2be503167b709d0",
+				"Address" : "tvWlXh_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "a3c1ea4b035168cfd8670dc048650387",
+				"Address" : "tvWlXh_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : True,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "美食家",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "b2c4ecdcc05170c7e040bd629d883054",
+				"Address" : "kVmQ_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "36874d0c8f39b6fde46daf11cec0b350",
+				"Address" : "kVmQ_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "司令",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "98fb5ead9a049550187933a6b5d79f88",
+				"Address" : "6fUjb_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "4c089cf430d8120ea01639148534fe83",
+				"Address" : "6fUjb_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "軍曹",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "0651b0017ef28bc1f54ba57c02e17083",
+				"Address" : "TeOI6Wbz_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "bfecaee804b06d84038894785d2b288e",
+				"Address" : "TeOI6Wbz_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "キャスケット",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "dadb69e20ca15debf5fbc3bbbfe68f53",
+				"Address" : "PacCN9VKb_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "1503c85c1c54e314abfbe903379b25d2",
+				"Address" : "PacCN9VKb_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : True,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "布団に包まれて",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "7555f9ba7819fa014f04a62a36e11739",
+				"Address" : "kBSyrSAt_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "f37de58a231984cecb369a5832379873",
+				"Address" : "kBSyrSAt_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "ヴァンパイア",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "c6a1e09200cc81568b39888059008a86",
+				"Address" : "KJRVKdRK_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "dcd06acec246b9de09c9adf08dc073a5",
+				"Address" : "KJRVKdRK_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "赤いリボン",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "ca046bfabe1068b35aff75b6cd19a2fd",
+				"Address" : "Pe3Z2b4kc_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "810b166e22fb2d7f651375dc41793d33",
+				"Address" : "Pe3Z2b4kc_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : True,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "縫えば治る",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "6262eae09ec74cd2993cf7349dcbb8f4",
+				"Address" : "s98okj_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Back" : {
+				"Hash" : "7c10a5937c489dd0c40c5bf0409da400",
+				"Address" : "s98okj_Back.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "97dc0b70995598c6465cb6af6e15aecb",
+				"Address" : "s98okj_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "防寒着",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "c316904610cf8959603607f8978d387b",
+				"Address" : "1ljsIZX1_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Back" : {
+				"Hash" : "c022092b18ecb7ff5192e1f2b5dea261",
+				"Address" : "1ljsIZX1_Back.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "89a1bcf52f7e208e0ad2d252fba29b8a",
+				"Address" : "1ljsIZX1_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "プレゼントフォーユー",
+			"Author" : "たけのこ",
+			"Package" : "Mira",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		}
+	],
+	"Visors" : [
+	],
+	"Nameplates" : [
+	],
+	"Stamps" : [
+	],
+	"Packages" : [
+		{
+			"Package" : "Mira",
+			"Format" : "Cosmic Mira Hat",
+			"Priority" : 1,
+			"IsLocalizable" : True
+		}
+	],
+	"IsLocalizable" : True
+}
