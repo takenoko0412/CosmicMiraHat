@@ -149,7 +149,7 @@
 			"Package" : "Mira",
 			"IsUnlockable" : false,
 			"FPS" : 1,
-			"IsLocalizable" :tTrue
+			"IsLocalizable" :true
 		},
 		{
 			"Main" : {
