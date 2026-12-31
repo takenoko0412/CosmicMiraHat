@@ -1,0 +1,11 @@
+{
+	"Id" : "CosmicMiraHat",
+	"Name" : "Cosmic Mira Hat",
+	"Author" : "たけのこ",
+	"Description" : "様々なオリジナルのハットやバイザー、ネームプレートを追加します。",
+	"Version" : "1.0",
+	"Build" : 0,
+	"Dependency" : [
+	],
+	"Hidden" : False
+}
